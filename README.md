@@ -1,1 +1,1 @@
-Its my portfolio project
+Mariami Gabechava - It's my portfolio project
